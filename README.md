@@ -16,6 +16,7 @@ For this project, I wanted to try Active Directory working in a simulated compan
 
 - Virtual Box
 - Windows Server 2022
+- Active Directory
 
 ## Steps
 
